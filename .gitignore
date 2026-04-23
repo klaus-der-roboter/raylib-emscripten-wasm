@@ -1,0 +1,23 @@
+# Build
+build/
+dist/
+*.o
+*.a
+*.so
+
+# Emscripten
+*.js
+*.wasm
+*.html
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Dependencies
+node_modules/
